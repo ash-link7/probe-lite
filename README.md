@@ -1,2 +1,5 @@
 # probe-lite
-Lightweight Lua utilities and helpers (probe-lite)
+
+Lightweight `Lua` utilities maintained by @ash-link7.
+
+- Focus: Measuring first, optimizing second, and deleting unused flags.
